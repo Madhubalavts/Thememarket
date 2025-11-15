@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Payment Successful</title>
+  <style>
+    body {
+  font-family: 'poppins', Arial, sans-serif;
+  background: #fafafa;
+  margin: 0;
+  color: #212121;
+}
+
+.modal-bar {
+  background: #6526a3;
+  color: #fff;
+  height: 62px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0 24px;
+}
+
+.logo {
+  font-family: 'Montserrat', Arial, sans-serif;
+  font-weight: bold;
+  font-size: 1.4rem;
+  letter-spacing: 0.02em;
+}
+
+.close-btn {
+  background: none;
+  border: none;
+  color: #fff;
+  font-size: 2.3rem;
+  cursor: pointer;
+}
+
+.success-section {
+  max-width: 410px;
+  margin: 38px auto;
+  text-align: center;
+  background: #fcfcfc;
+  border-radius: 16px;
+  padding: 14px 12px 30px 12px;
+  box-shadow: 0 0 11px #ececec;
+}
+
+.icon-success {
+  margin: 26px 0 13px 0;
+}
+
+h2 {
+  font-size: 2rem;
+  font-weight: 700;
+  margin: 0 0 8px 0;
+}
+
+.desc {
+  font-size: 1.18rem;
+  margin-bottom: 30px;
+  color: #222;
+}
+
+.details-label {
+  text-align: left;
+  margin-bottom: 7px;
+  margin-left: 18px;
+  font-size: 1.02rem;
+  font-weight: 500;
+}
+
+.details-card {
+  background: #f8f8f8;
+  border-radius: 16px;
+  margin: 0 auto 25px auto;
+  padding: 15px 23px 15px 23px;
+  width: 90%;
+  box-shadow: 1px 3px 8px #ececec;
+}
+
+.details-row {
+  display: flex;
+  justify-content: space-between;
+  font-size: 1.04rem;
+  margin-bottom: 8px;
+  color: #a1a1a1;
+  font-weight: 600;
+}
+
+.details-row .value {
+  color: #232323;
+  font-weight: bold;
+}
+
+.details-row .green {
+  color: #49bc37;
+}
+
+.bold {
+  font-weight: bold;
+}
+
+.back-btn {
+  background: #78c92a;
+  color: #fff;
+  border: none;
+  border-radius: 9px;
+  padding: 11px 38px;
+  font-size: 1rem;
+  font-weight: bold;
+  box-shadow: 2px 4px 9px #d1ded1;
+  cursor: pointer;
+  margin-top: 12px;
+  margin-bottom: 5px;
+}
+
+.back-btn:hover {
+  background: #62aa24;
+}
+
+@media (max-width: 500px) {
+  .success-section {
+    max-width: 97vw;
+    padding: 14px 2px 24px 2px;
+  }
+  .details-card {
+    width: 99%;
+    padding: 13px 7px 13px 7px;
+  }
+}
+
+  </style>
+</head>
+<body>
+  <div class="modal-bar">
+    <span class="logo">Thememarket</span>
+    <button class="close-btn">&times;</button>
+  </div>
+  <div class="success-section">
+    <div class="icon-success">
+      <svg height="110" width="110">
+        <circle cx="55" cy="55" r="50" fill="#49bc37"/>
+        <polyline points="33,59 53,80 84,35" fill="none" stroke="#fff" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/>
+      </svg>
+    </div>
+    <h2>Payment Successful</h2>
+    <div class="desc">Successful Paid <span style="font-weight:700;">US$ 191.00</span></div>
+    <div class="details-label">Payment Details</div>
+    <div class="details-card">
+      <div class="details-row"><span>Transaction ID</span><span class="value bold">356144228732</span></div>
+      <div class="details-row"><span>Date</span><span class="value bold">21 May 2025</span></div>
+      <div class="details-row"><span>Type of Transaction</span><span class="value bold">Credit Card</span></div>
+      <div class="details-row"><span>Amount</span><span class="value bold">US$ 191.00</span></div>
+      <div class="details-row"><span>Tax%</span><span class="value bold">$90</span></div>
+      <div class="details-row"><span>Status</span><span class="value bold green">Success</span></div>
+    </div>
+    <a href="index.html"><button class="back-btn">Back to Home</button></a>
+  </div>
+</body>
+</html>

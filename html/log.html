@@ -1,0 +1,218 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Sign in / Create Account</title>
+  <style>
+    body {
+  font-family: 'poppins', sans-serif;
+  background: #f7f7f7;
+  margin: 0;
+}
+
+.modal-container {
+  max-width: 610px;
+  width: 93vw;
+  margin: 30px auto;
+  background: #fff;
+  border-radius: 16px;
+  box-shadow: 0 0 18px #e0e0e0;
+  display: flex;
+  overflow: hidden;
+  position: relative;
+  min-height: 360px;
+}
+
+.circle-bg {
+  flex: 1.2;
+  position: relative;
+  background: #f7faff;
+  min-height: 340px;
+}
+
+.circle {
+  position: absolute;
+  border-radius: 50%;
+  background: radial-gradient(circle at 40% 40%, #43a0ec 85%, #2573c0 100%);
+  opacity: 0.86;
+}
+
+.circle1 { width: 260px; height: 260px; left: -90px; top: -70px; }
+.circle2 { width: 130px; height: 130px; left: 60px; top: 220px; }
+.circle3 { width: 120px; height: 120px; right: -60px; bottom: -40px; }
+.circle4 { width: 85px; height: 85px; left: 110px; bottom: -10px; opacity: 0.94; }
+
+.form-container {
+  flex: 2;
+  padding: 38px 32px 18px 32px;
+  display: flex;
+  flex-direction: column;
+  position: relative;
+}
+
+.close-btn {
+  position: absolute;
+  top: 18px;
+  right: 16px;
+  font-size: 1.76rem;
+  background: none;
+  border: none;
+  color: #888;
+  cursor: pointer;
+}
+
+h2 {
+  text-align: center;
+  font-size: 2rem;
+  font-weight: bold;
+  margin: 0 0 22px 0;
+}
+
+form {
+  display: flex;
+  flex-direction: column;
+  gap: 13px;
+}
+
+input[type="text"], input[type="email"] {
+  padding: 11px 10px;
+  border: 1px solid #ccc;
+  border-radius: 7px;
+  font-size: 1rem;
+  background: #fcfcfc;
+  margin-bottom: 0;
+}
+
+.checkbox-row {
+  display: flex;
+  align-items: center;
+  margin-bottom: 7px;
+}
+
+.checkbox-row label {
+  margin-left: 9px;
+  font-size: 0.98rem;
+}
+
+.checkbox-row a {
+  color: #2d7fc3;
+  text-decoration: underline;
+}
+
+.account-btn {
+  background: #78c92a;
+  color: #fff;
+  border: none;
+  border-radius: 7px;
+  padding: 11px 0;
+  font-size: 1.11rem;
+  font-weight: bold;
+  box-shadow: 2px 4px 7px #dae1d9;
+  margin-top: 13px;
+  cursor: pointer;
+}
+
+.account-btn:hover {
+  background: #62aa24;
+}
+
+.divider {
+  text-align: center;
+  color: #878787;
+  margin: 18px 0 10px 0;
+  position: relative;
+  font-size: 1.1rem;
+}
+
+.divider:before, .divider:after {
+  content: "";
+  display: inline-block;
+  vertical-align: middle;
+  width: 43%;
+  height: 2px;
+  background: #ececec;
+  margin: 0 7px;
+}
+
+.google-btn {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  width: 98%;
+  margin: 0 auto 9px auto;
+  background: #fff;
+  border: 1px solid #d3d3d3;
+  color: #222;
+  font-size: 1rem;
+  font-weight: 500;
+  border-radius: 7px;
+  padding: 10px 0;
+  cursor: pointer;
+  box-shadow: 1px 2px 8px #e0e0e0;
+  justify-content: center;
+}
+
+.g-icon {
+  height: 23px;
+  width: 23px;
+}
+
+.login-link {
+  text-align: center;
+  font-size: 1.05rem;
+  margin-top: 12px;
+  color: #2e2e2e;
+}
+
+.login-link a {
+  color: #e13e2a;
+  font-weight: bold;
+  text-decoration: none;
+}
+
+@media (max-width: 700px) {
+  .modal-container {
+    flex-direction: column;
+    max-width: 98vw;
+  }
+  .form-container {
+    padding: 28px 8vw 12px 8vw;
+  }
+  .circle-bg {
+    display: none;
+  }
+}
+
+  </style>
+</head>
+<body>
+  <div class="modal-container">
+    <div class="circle-bg">
+      <div class="circle circle1"></div>
+      <div class="circle circle2"></div>
+      <div class="circle circle3"></div>
+      <div class="circle circle4"></div>
+    </div>
+    <div class="form-container">
+      <button class="close-btn">&times;</button>
+      <h2>Sing in</h2>
+      <form>
+        <input type="text" placeholder="Full name" />
+        <input type="email" placeholder="Email" />
+        <div class="checkbox-row">
+          <input type="checkbox" id="terms" />
+          <label for="terms">I understood the <a href="#">terms &amp; policy</a>.</label>
+        </div>
+        <button type="submit" class="account-btn">Create Account</button>
+      </form>
+      <div class="divider"><span>OR</span></div>
+      <button class="google-btn">
+        <img src="https://upload.wikimedia.org/wikipedia/commons/5/53/Google_%22G%22_Logo.svg" alt="G" class="g-icon" />
+        Sign in with Google
+      </button>
+      <div class="login-link">Already have an account ? <a href="#">Log in</a></div>
+    </div>
+  </div>
+</body>
+</html>

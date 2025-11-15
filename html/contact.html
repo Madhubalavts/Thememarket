@@ -1,0 +1,267 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Thememarket</title>
+    <link rel="stylesheet" href="../css/index.css">
+
+    <!-- Google Font similar to the image -->
+    <link href="https://fonts.googleapis.com/css2?family=Lobster&family=Poppins:wght@400;500;600&display=swap" rel="stylesheet">
+
+    <!-- Icons -->
+    <script src="https://unpkg.com/phosphor-icons"></script>
+    <!-- Font Awesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+
+<body>
+
+    <header class="navbar">
+        <div class="logo">Thememarket</div>
+
+        <input type="checkbox" id="menu-toggle">
+        <label for="menu-toggle" class="menu-icon">
+            <i class="ph ph-list"></i>
+        </label>
+
+        <nav class="nav-links">
+            <a href="index.html">Home</a>
+            <a href="theme.html">Themes</a>
+            <a href="template.html">Templates</a>
+            <a href="about.html">About Us</a>
+            <a href="contact.html" class="active">Contact</a>
+        </nav>
+
+        <div class="icons1">
+            <a href="log.html"><i class="ph ph-user-circle user-icon"></i></a>
+            <a href="cart.html"><i class="ph ph-shopping-cart cart-icon"></i></a>
+        </div>
+    </header>
+
+    <!-- HERO -->
+<div class="hero">
+    <div class="hero-content1">
+        <h1>We'd Love to Hear From You</h1>
+
+        <div class="search-box1">
+            <input type="text" placeholder="Search for WordPress, e-commerce...">
+            <button>Search</button>
+        </div>
+    </div>
+</div>
+
+<!-- STATS -->
+<section class="stats1">
+    <h2>Get In Touch</h2>
+
+    <p>Have questions or need assistance? We're here to help. Reach out to us through any<br>of the following channels.</p>
+</section>
+
+<div class="contact-section">
+    <div class="contact-card">
+        <img src="https://cdn-icons-png.flaticon.com/512/561/561127.png" alt="Email Icon" class="icon">
+        <h3>Email Us</h3>
+        <p>Our team is here to help</p>
+        <p class="info">support@marketplace.com</p>
+    </div>
+
+    <div class="contact-card">
+        <img src="https://cdn-icons-png.flaticon.com/512/724/724664.png" alt="Phone Icon" class="icon">
+        <h3>Call Us</h3>
+        <p>Mon–Fri from 9am to 6pm</p>
+        <p class="info">+1 (555) 123-4567</p>
+    </div>
+
+    <div class="contact-card">
+        <img src="https://cdn-icons-png.flaticon.com/512/2462/2462719.png" alt="Chat Icon" class="icon">
+        <h3>Live Chat</h3>
+        <p>Get instant support</p>
+        <p class="info">Average response: 2 minutes</p>
+    </div>
+</div>
+
+    
+    <h2 class="our">Send Us a Message</h2>
+    <h2 class="every">Fill out the form below and we'll get back to you as soon as possible</h2>
+
+<form class="contact-form">
+        <div class="input-row">
+            <div class="input-group">
+                <label for="fname">First Name</label>
+                <input type="text" id="fname" name="firstname">
+            </div>
+            <div class="input-group">
+                <label for="lname">Last Name</label>
+                <input type="text" id="lname" name="lastname">
+            </div>
+        </div>
+        <div class="input-group full-width">
+            <label for="email">Email Address</label>
+            <input type="email" id="email" name="email">
+        </div>
+        <div class="input-group full-width">
+            <label for="message">Message</label>
+            <textarea id="message" name="message"></textarea>
+        </div>
+        <button type="submit">Send Message</button>
+    </form>
+
+     <h2 class="our">Frequently Asked Questions</h2>
+    <h2 class="every">Quick answers to common questions</h2>
+
+    <div class="container py-5" style="max-width: 900px; margin-left: 300px;">
+
+    <!-- FAQ 1 -->
+    <div class="faq-box"  onclick="toggleAnswer(this)">
+        What are your support hours?
+        <span class="arrow">&#9660;</span>
+    </div>
+    <div class="faq-answer" style="display:block;">
+        Our support team is available Monday through Friday, 9:00 AM to 6:00 Pm EST. We<br>also monitor emails on weekends and will respond
+        as soon as possible.
+    </div>
+
+    <!-- FAQ 2 -->
+    <div class="faq-box" onclick="toggleAnswer(this)">
+        How quickly will I get a response?
+        <span class="arrow">&#9660;</span>
+    </div>
+    <div class="faq-answer" style="display:block;">
+        Responses times vary by department: Sales inquiries within 2 hours, Supports tickets<br>within 4 hours, and general inquiries
+        within 24 hours during business days.
+    </div>
+
+    <!-- FAQ 3 -->
+    <div class="faq-box" onclick="toggleAnswer(this)">
+        Do you offer phone support?
+        <span class="arrow">&#9660;</span>
+    </div>
+    <div class="faq-answer" style="display:block;">
+        Yes! Phone support is available for Business plan subscribers. All other customers<br>can reach us via email, live chat or our contact form.
+    </div>
+
+    <!-- FAQ 4 -->
+    <div class="faq-box" onclick="toggleAnswer(this)">
+        Can I schedule a demo or consultation?
+        <span class="arrow">&#9660;</span>
+    </div>
+    <div class="faq-answer" style="display:block;">
+        Absolutely! Contact our sales team at sales@marketplace.com to schedule a<br>personalized demo or consultation session.
+    </div>
+
+    <!-- FAQ 5 -->
+    <div class="faq-box" onclick="toggleAnswer(this)">
+        Where is your company located?
+        <span class="arrow">&#9650;</span>
+    </div>
+    <div class="faq-answer" style="display:block;">
+        Our headquarters is located in San Francisco, CA, but we have a global remote team<br>
+        serving customers in over 150 countries.
+    </div>
+    <h2 class="every">Still have questions?</h2>
+    <!-- Help Center Button -->
+    <div class="text-center" style="margin-left: 350px;">
+        <button class="help-btn">Visit help Center</button>
+    </div>
+
+</div>
+
+<div class="support-box">
+    <div class="support-icon">
+        <i class="fas fa-check-circle"></i>
+    </div>
+
+    <h1 class="support-title">We're Here to Help</h1>
+
+    <p class="support-text">
+        Our dedicated support team is committed to providing you with the best
+        experience. Whether you need technical assistance, have sales questions,
+        or just want to say hello, we're always happy to hear from you.
+    </p>
+
+    <div class="features">
+        <div class="feature-item">
+            <i class="fas fa-check-circle"></i> 24-hour response time
+        </div>
+
+        <div class="feature-item">
+            <i class="fas fa-check-circle"></i> Expert support team
+        </div>
+
+        <div class="feature-item">
+            <i class="fas fa-check-circle"></i> Multiple contact options
+        </div>
+    </div>
+</div>
+
+<footer>
+    <div class="footer-container">
+
+        <!-- Logo + Left Links -->
+        <div class="footer-column">
+            <h2 class="logo">ThemeMarket</h2>
+            <a href="#">All Items</a>
+            <a href="#">WordPress Themes</a>
+            <a href="#">HTML Templates</a>
+            <a href="#">UI Templates</a>
+            <a href="#">Plugins</a>
+        </div>
+
+        <!-- Company -->
+        <div class="footer-column">
+            <h4>Company</h4>
+            <a href="#">About</a>
+            <a href="#">Careers</a>
+            <a href="#">Contact</a>
+            <a href="#">Press</a>
+            <a href="#">Blog</a>
+        </div>
+
+        <!-- Support -->
+        <div class="footer-column">
+            <h4>Support</h4>
+            <a href="#">Help Center</a>
+            <a href="#">Documentation</a>
+            <a href="#">Forums</a>
+            <a href="#">Contact Support</a>
+        </div>
+
+        <!-- Legal -->
+        <div class="footer-column">
+            <h4>Legal</h4>
+            <a href="#">Terms of Service</a>
+            <a href="#">Privacy Policy</a>
+            <a href="#">License Agreement</a>
+
+            <!-- Social Icons -->
+            <div class="social-icons">
+                <a href="#">f</a>
+                <a href="#"><i class="fab fa-instagram"></i></a>
+                <a href="#"><i class="fab fa-twitter"></i></a>
+                <a href="#">in</a>
+            </div>
+        </div>
+    </div>
+
+    <div class="footer-bottom">
+        © 2025 ThemeMarket. All rights reserved.
+    </div>
+</footer>
+
+<script>
+    document.querySelectorAll(".faq-box").forEach(faq => {
+    faq.addEventListener("click", () => {
+        const next = faq.nextElementSibling;
+
+        if (next && next.classList.contains("faq-answer")) {
+            next.style.display = next.style.display === "block" ? "none" : "block";
+        }
+
+        faq.querySelector(".arrow").classList.toggle("rotate");
+    });
+});
+</script>
+
+</body>
+</html>
